@@ -236,5 +236,5 @@ where w = width, h = height
 
 ---
 
-**Created for: Design and Analysis of Algorithms Course**  
+**Created for: Design and Analysis of Algorithms Quiz 2 Project**  
 **Project Type: Educational Game with Graph Algorithm Implementation**
